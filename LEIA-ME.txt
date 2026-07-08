@@ -1,0 +1,20 @@
+CENTRAL DE EXCEÇÕES v1.1
+
+Ajustes desta versão:
+- Tema em vermelho vinho.
+- Cards menores.
+- Card sem solicitante para ficar mais limpo.
+- Painel lateral com botão de fechar.
+- Tecla ESC fecha o painel.
+- Formulário sem textos de exemplo nos campos.
+- Layout mais compacto.
+
+Como usar:
+1. Extraia o ZIP.
+2. Abra o index.html no navegador.
+3. Cadastre as exceções pelo botão + Nova exceção.
+4. Clique em um card para ver detalhes.
+5. Use Copiar para Teams, Editar, Finalizar ou Excluir.
+
+Observação:
+Os dados ficam salvos no navegador/computador usado.
